@@ -225,7 +225,7 @@ Use the following steps to develop a feature.
     \end{enumerate}
     %
 
-    \item \verb+devtools::release()+ \\
+    \item \verb+usethis::use_release_issue()+ \\
           But don't actually release to CRAN!
 
   \end{enumerate}

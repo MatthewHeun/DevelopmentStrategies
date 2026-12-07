@@ -335,7 +335,7 @@ Use the following steps to release a new version (\texttt{x.x.x}).
 
       \end{enumerate}
 
-	  \item \verb+devtools::release()+ \\
+	  \item \verb+usethis::use_release_issue()+ \\
             If \texttt{ERROR: No upstream branch} occurs,
             push the \texttt{release-x.x.x} branch to GitHub using
             \texttt{git push -u origin release-x.x.x}
